@@ -83,7 +83,7 @@ export default function Page() {
           data-etch-element="container"
           className="container align-center row-gap-s"
         >
-          <h3 className="h3">What no longer gets in the way when you go custom:</h3>
+          <h3 className="h3 text-center">What no longer gets in the way when you go custom:</h3>
 
           <div className="friction-grid">
             {[
@@ -105,52 +105,63 @@ export default function Page() {
         </div>
       </section>
 
-      {/* RELIABILITY CALLOUT */}
-      <section data-etch-element="section" className="section-sm">
-        <div data-etch-element="container" className="container card row-gap-s">
-          <div>
-            <p className="muted">I know what you're thinking —</p>
-            <h2>"If it's not a big brand, it won't be reliable…."</h2>
-          </div>
+{/* RELIABILITY CALLOUT */}
+<section data-etch-element="section" className="section">
+  <div data-etch-element="container" className="container">
+    <div className="card row-gap-s">
+      <div>
+        <p className="muted">I know what you're thinking —</p>
+        <h2 className="h2">"If it's not a big brand, it won't be reliable…."</h2>
+      </div>
 
-          <div>
-            <p className="muted">Here's the thing (and what they don't want you to know) —</p>
-            <p className="h3">
-              A custom OS built specifically for your business is often <br></br>more reliable,
-              more effective, more efficient— and costs less.
-            </p>
-          </div>
-        </div>
-      </section>
+      <div>
+        <p className="muted">Here's the thing (and what they don't want you to know) —</p>
+        <p className="h3">
+          A custom OS built specifically for your business is often <br />
+          more reliable, more effective, more efficient — and costs less.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      {/* IMPROVES */}
-      <section data-etch-element="section" className="section">
-        <div data-etch-element="container" className="container">
-          <h2 className="h1">Here's what improves:</h2>
-        </div>
 
-        <div data-etch-element="container" className="container card pills-grid">
-          {[
-            "Automations",
-            "Workflows",
-            "Departments",
-            "Business Logic",
-            "Roles",
-            "Permissions",
-            "Integrations",
-            "Intelligence",
-          ].map((label) => (
-            <div key={label} className="pill">
-              <span aria-hidden="true" className="pill-dot" />
-              <span className="font-heavy">{label}</span>
-            </div>
-          ))}
+{/* IMPROVES */}
+<section data-etch-element="section" className="section">
+  <div data-etch-element="container" className="container row-gap-m">
+    {/* Heading */}
+    <div className="row-gap-xs">
+      <h2 className="h2">What gets better</h2>
+      <p className="muted">
+        These aren’t features. They’re the systems that quietly make everything work.
+      </p>
+    </div>
+
+    {/* Pills */}
+    <div className="card pills-grid">
+      {[
+        "Automations",
+        "Workflows",
+        "Departments",
+        "Business Logic",
+        "Roles",
+        "Permissions",
+        "Integrations",
+        "Intelligence",
+      ].map((label) => (
+        <div key={label} className="pill">
+          <span aria-hidden="true" className="pill-dot" />
+          <span className="font-heavy">{label}</span>
         </div>
-      </section>
+      ))}
+    </div>
+  </div>
+</section>
+
 
       {/* WHAT'S YOUR LOGIK */}
       <section data-etch-element="section" className="section">
-        <div data-etch-element="container" className="row-gap-s container">
+        <div data-etch-element="container" className="row-gap-xs container">
           <h2 className="h2">So — what's your logik?</h2>
           <p className="muted">
             Most platforms force one answer. Custom software lets you define the rules.

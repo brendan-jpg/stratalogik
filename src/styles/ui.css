@@ -1,3 +1,17 @@
+.logo-wrap{
+  display: block;
+  width: clamp(160px, 26vw, 260px);
+  max-width: 100%;
+}
+
+.logo-img{
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+
 /* ===== Type ===== */
 .kicker {
   font-size: var(--fs-s);
@@ -264,12 +278,6 @@ textarea.input {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-}
-
-.logo-img {
-  height: auto;
-  width: auto;
-  object-fit: contain;
 }
 
 .small {

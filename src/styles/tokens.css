@@ -25,11 +25,17 @@
   --pad-m: 16px;
   --pad-l: 26px;
 
-  --fs-s: 14px;
-  --fs: 16px;
-  --fs-l: 18px;
-  --fs-xl: 36px;
-  --fs-xxl: 52px;
+  /* ===== Fluid Typography =====
+     Mobile min → viewport scaling → desktop max
+     Assumes ~360px → 1440px range
+  */
+
+  --fs-s: clamp(13px, 0.9vw, 14px);
+  --fs: clamp(15px, 1vw, 16px);
+  --fs-l: clamp(17px, 1.15vw, 18px);
+
+  --fs-xl: clamp(28px, 3.2vw, 36px);
+  --fs-xxl: clamp(38px, 4.8vw, 52px);
 
   color-scheme: dark;
 }

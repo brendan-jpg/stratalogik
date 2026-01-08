@@ -1,15 +1,24 @@
 "use server";
 
-import { Resend } from 'resend';
+import { Resend } from "resend";
 import { createClient } from "@supabase/supabase-js";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const resend = new Resend(process.env.RESEND_API_KEY!);
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
-const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+const supabaseSecretKey = process.env.NEXT_SECRET_SUPABASE_KEY!;
 
-const supabase = createClient(supabaseUrl, serviceRoleKey, {
-  auth: { persistSession: false },
+/**
+ * Server-only Supabase client
+ * - Uses SECRET key
+ * - No session persistence
+ * - Safe for inserts / admin ops
+ */
+const supabase = createClient(supabaseUrl, supabaseSecretKey, {
+  auth: {
+    persistSession: false,
+    autoRefreshToken: false,
+  },
 });
 
 export async function submitLead(formData: FormData) {
@@ -23,22 +32,32 @@ export async function submitLead(formData: FormData) {
     return { ok: false, error: "Missing required fields" };
   }
 
-  // Insert into Supabase
+  /* ============================
+     Insert into Supabase
+  ============================ */
   const { error: dbError } = await supabase
     .from("leads")
-    .insert([{ name, email, phone, industry, message }]);
+    .insert({
+      name,
+      email,
+      phone,
+      industry,
+      message,
+    });
 
   if (dbError) {
     console.error("Lead insert failed:", dbError);
     return { ok: false, error: dbError.message };
   }
 
-  // Send email notification
+  /* ============================
+     Email notification (non-blocking)
+  ============================ */
   try {
     await resend.emails.send({
-      from: 'StrataLOGIK <brendan@mail.stratalogik.io>',
-      to: ['brendan@stratalogik.io'], // ← Change this to your email!
-      subject: `New Lead: ${name} - ${industry}`,
+      from: "StrataLOGIK <brendan@mail.stratalogik.io>",
+      to: ["brendan@stratalogik.io"],
+      subject: `New Lead: ${name} – ${industry}`,
       html: `
         <h2>New Lead Submission</h2>
         <p><strong>Name:</strong> ${name}</p>
@@ -53,7 +72,7 @@ export async function submitLead(formData: FormData) {
     });
   } catch (emailError) {
     console.error("Email error:", emailError);
-    // Don't fail the request - lead was saved successfully
+    // Lead is already saved — do not fail request
   }
 
   return { ok: true };
