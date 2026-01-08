@@ -1,0 +1,35 @@
+/* ===== Tokens (dark) ===== */
+:root {
+  --bg: #0b0f12;
+  --bg-2: #0f1520;
+
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-2: rgba(255, 255, 255, 0.06);
+
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.72);
+
+  --accent: #7ed957;
+  --accent-soft: rgba(126, 217, 87, 0.16);
+
+  --danger: #DC2626;
+
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 22px;
+
+  --pad-s: 10px;
+  --pad-m: 16px;
+  --pad-l: 26px;
+
+  --fs-s: 14px;
+  --fs: 16px;
+  --fs-l: 18px;
+  --fs-xl: 36px;
+  --fs-xxl: 52px;
+
+  color-scheme: dark;
+}

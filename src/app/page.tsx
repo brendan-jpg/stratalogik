@@ -1,339 +1,207 @@
 import Image from "next/image";
 import { LeadForm } from "./components/LeadForm";
 
-export default function Home() {
+// app/page.tsx
+
+export default function Page() {
   return (
-    <>
-      <header className="site-header">
-        <div className="site-header-inner">
-          <a href="#" className="logo-link" aria-label="strataLOGIK home">
-            <Image
-              src="/strata-logo.png"
-              alt="strataLOGIK"
-              width={200}
-              height={200}
-              priority
-              className="logo-img"
-            />
-          </a>
+    <main>
+      {/* HERO */}
+      <section data-etch-element="section" className="section">
+        <div data-etch-element="container" className="container row-gap-s">
+          <div className="pill">
+            <span aria-hidden="true" className="pill-dot" />
+            <span className="small">
+              Custom internal operating systems for real operations
+            </span>
+          </div>
 
-          <a className="btn" href="#lead">
-            Build V1
-          </a>
+          <h1 className="h1">
+            Fully custom internal OS for your org. <br />
+            Your Business. Your Logik.
+          </h1>
+
+          <p className="lead">
+            No duct tape. No forcing five different tools to work together. When
+            operations outgrow cookie-cutter platforms, you need a system built
+            for your business — and your business only.
+          </p>
+
+          <div className="btn">
+            <a href="#lead">Try V1</a>
+          </div>
         </div>
-      </header>
 
-      <main className="bg-grid">
-        {/* Hero */}
-        <section className="section">
-          <div className="container">
-            <div className="pill" style={{ marginBottom: 18 }}>
-              <span className="pill-dot" aria-hidden="true" />
-              <span className="small">
-                Custom internal operating systems for real operations
-              </span>
+        <div data-etch-element="container" className="container grid-3">
+          <div className="card flex-column">
+            <div className="pill">
+              <span aria-hidden="true" className="pill-dot" />
+              <span className="font-heavy small">End-to-End</span>
             </div>
+            <div className="muted">From requirements → build → launch → iteration.</div>
+          </div>
 
-            <h1 className="h1">
-              Fully custom internal OS for your org.
-              <br />
-              Your business. Your Logik.
-            </h1>
-
-            <p className="lead" style={{ marginTop: 12 }}>
-              No duct tape. No forcing five different tools to work together.
-              When operations outgrow cookie-cutter platforms, you need a system
-              built for your business — and your business only.
-            </p>
-
-            <div
-              style={{
-                marginTop: 28,
-                display: "flex",
-                gap: 12,
-                flexWrap: "wrap",
-              }}
-            >
-              <a className="btn" href="#lead">
-                Build V1
-              </a>
+          <div className="card flex-column">
+            <div className="pill">
+              <span aria-hidden="true" className="pill-dot" />
+              <span className="font-heavy small">One-to-One</span>
             </div>
-
-            {/* Hero cards */}
-            <div style={{ marginTop: 120 }} className="grid-3">
-              <div className="card">
-                <div className="pill" style={{ marginBottom: 10 }}>
-                  <span className="pill-dot" aria-hidden="true" />
-                  <span style={{ fontWeight: 750 }}>End-to-end</span>
-                </div>
-                <div className="muted">
-                  From requirements → build → launch → iteration.
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="pill" style={{ marginBottom: 10 }}>
-                  <span className="pill-dot" aria-hidden="true" />
-                  <span style={{ fontWeight: 750 }}>One-to-one</span>
-                </div>
-                <div className="muted">
-                  You have a direct relationship with the developer.
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="pill" style={{ marginBottom: 10 }}>
-                  <span className="pill-dot" aria-hidden="true" />
-                  <span style={{ fontWeight: 750 }}>Your Logik</span>
-                </div>
-                <div className="muted">
-                  Rules, workflows, permissions, approvals — your way.
-                </div>
-              </div>
+            <div className="muted">
+              You have a direct, ongoing relationship with the developer.
             </div>
           </div>
-        </section>
 
-                <section className="section">
-          <div className="container">
-            <div className="pill" style={{ marginBottom: 18 }}>
-              <span className="pill-dot" aria-hidden="true" />
-              <span className="small">
-                Custom internal operating systems for real operations
-              </span>
+          <div className="card flex-column">
+            <div className="pill">
+              <span aria-hidden="true" className="pill-dot" />
+              <span className="font-heavy small">Your Logik</span>
             </div>
-
-            <h1 className="h1">
-              Fully custom internal OS for your org.
-              <br />
-              Your business. Your Logik.
-            </h1>
-
-            <p className="lead" style={{ marginTop: 12 }}>
-              No duct tape. No forcing five different tools to work together.
-              When operations outgrow cookie-cutter platforms, you need a system
-              built for your business — and your business only.
-            </p>
-
-            <div
-              style={{
-                marginTop: 28,
-                display: "flex",
-                gap: 12,
-                flexWrap: "wrap",
-              }}
-            >
-              <a className="btn" href="#lead">
-                Build V1
-              </a>
-            </div>
-
-            {/* Hero cards */}
-            <div style={{ marginTop: 120 }} className="grid-3">
-              <div className="card">
-                <div className="pill" style={{ marginBottom: 10 }}>
-                  <span className="pill-dot" aria-hidden="true" />
-                  <span style={{ fontWeight: 750 }}>End-to-end</span>
-                </div>
-                <div className="muted">
-                  From requirements → build → launch → iteration.
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="pill" style={{ marginBottom: 10 }}>
-                  <span className="pill-dot" aria-hidden="true" />
-                  <span style={{ fontWeight: 750 }}>One-to-one</span>
-                </div>
-                <div className="muted">
-                  You have a direct relationship with the developer.
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="pill" style={{ marginBottom: 10 }}>
-                  <span className="pill-dot" aria-hidden="true" />
-                  <span style={{ fontWeight: 750 }}>Your Logik</span>
-                </div>
-                <div className="muted">
-                  Rules, workflows, permissions, approvals — your way.
-                </div>
-              </div>
+            <div className="muted">
+              Rules, workflows, permissions, approvals — your way.
             </div>
           </div>
-        </section>
-
-        {/* Problem / Reframe */}
-        <section className="section-sm">
-          <div className="container">
-            <div className="grid-2">
-              <div className="card card-strong">
-                <h2 className="h2">The box problem</h2>
-                <p className="muted" style={{ margin: 0 }}>
-                  Big programs want to appeal to everyone, so they try to fit you
-                  into their box. They profit — and you pay the price by trying to
-                  “make it work.”
-                </p>
-              </div>
-
-              <div className="card card-strong">
-                <h2 className="h2">The right direction</h2>
-                <p className="muted" style={{ margin: 0 }}>
-                  You shouldn’t have to make your business adapt to a system.
-                  Your system should adapt to your business.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Friction Removal + Reframe */}
-<section className="section-sm">
-  <div className="container">
-    <div className="grid-2">
-      {/* Left: What disappears */}
-      <div className="card card-strong">
-        <h3 className="h3" style={{ marginBottom: 12 }}>
-          What no longer gets in the way
-        </h3>
-
-        <ul className="clean-list muted" style={{ lineHeight: 1.7 }}>
-          <li>Admin work</li>
-          <li>Confusion across teams</li>
-          <li>Manual logging, creating, tracking</li>
-          <li>Poor client experience</li>
-          <li>Slow, clunky workflows</li>
-          <li>Navigating through things you don’t need</li>
-          <li>“Working around” your system</li>
-        </ul>
-      </div>
-
-      {/* Right: Objection + confidence */}
-      <div className="card card-strong">
-        <p className="lead" style={{ marginTop: 0 }}>
-          I know what you’re thinking —
-          <br />
-          <strong>
-            “If it’s not one of the big brands, it won’t be reliable.”
-          </strong>
-        </p>
-
-        <p className="muted">
-          Here’s the thing (and what they don’t want you to know):
-          <br />
-          a custom OS built specifically for your business is often
-          <strong> more reliable, more effective, more efficient</strong> —
-          and costs <strong>less</strong>.
-        </p>
-
-        <p className="muted">
-          It’s not just “better.” It’s the kind of decision that makes you say:
-          <br />
-          <em>“I can’t believe we didn’t do this years ago.”</em>
-        </p>
-
-        <p style={{ marginBottom: 0 }}>
-          In fact — we’re confident enough to build you a{" "}
-          <strong>Version 1</strong> that you can test and decide if it’s right
-          for you.
-        </p>
-      </div>
-    </div>
-
-    {/* Capabilities */}
-    <div
-      className="card"
-      style={{
-        marginTop: 18,
-        display: "flex",
-        flexWrap: "wrap",
-        gap: 12,
-      }}
-    >
-      {[
-        "Automations",
-        "Workflows",
-        "Departments",
-        "Business Logic",
-        "Features",
-      ].map((label) => (
-        <div key={label} className="pill">
-          <span className="pill-dot" aria-hidden="true" />
-          <span style={{ fontWeight: 700 }}>{label}</span>
         </div>
-      ))}
-    </div>
-  </div>
-</section>
+      </section>
 
+      {/* ADAPTATION SECTION */}
+      <section data-etch-element="section" className="section">
+        <div
+          data-etch-element="container"
+          className="container center row-gap-s align-center"
+        >
+          <h2 className="h2 text-center">
+            You shouldn’t have to make your business adapt to a system – your
+            system should adapt to your business.
+          </h2>
+          <p className="lead text-center">
+            Big programs want to appeal to everyone, so they try to fit you into
+            their box. They profit — and you pay the price by trying to “make it
+            work.”
+          </p>
+        </div>
 
-        {/* Logik */}
-        <section id="logik" className="section">
-          <div className="container">
-            <h2 className="h2">So — what’s your logik?</h2>
-            <p className="lead" style={{ marginTop: 8 }}>
-              Most platforms force one answer. Custom software lets you define
-              the rules.
-            </p>
+        <div
+          data-etch-element="container"
+          className="container align-center row-gap-s"
+        >
+          <h3 className="h3">What no longer gets in the way when you go custom:</h3>
 
-            <div className="grid-2" style={{ marginTop: 18 }}>
-              {[
-                ["Payments", "Bi-weekly employees, weekly contractors?"],
-                ["Proposals", "Manual every time — or automated?"],
-                ["Onboarding", "Same flow or personalized?"],
-                ["Workflow", "Change by department or deal size?"],
-              ].map(([title, desc]) => (
-                <div key={title} className="card">
-                  <div style={{ fontWeight: 750, marginBottom: 10 }}>
-                    {title}
-                  </div>
-                  <div className="muted">{desc}</div>
+          <div className="friction-grid">
+            {[
+              "Admin work",
+              "Cross team confusion",
+              "Manual logging, creating, tracking",
+              "Poor client experience",
+              "“Working around” your system",
+              "Slow, clunky workflows",
+            ].map((label) => (
+              <div key={label} className="friction-cell">
+                <div className="pill">
+                  <span aria-hidden="true" className="red-pill-dot" />
+                  <span className="font-heavy small">{label}</span>
                 </div>
-              ))}
-            </div>
-
-            <div className="card card-strong" style={{ marginTop: 18 }}>
-              <p style={{ margin: 0 }}>
-                Imagine every piece of your system built for{" "}
-                <span style={{ color: "var(--accent)", fontWeight: 750 }}>
-                  YOUR
-                </span>{" "}
-                operations,{" "}
-                <span style={{ color: "var(--accent)", fontWeight: 750 }}>
-                  YOUR
-                </span>{" "}
-                workflow,{" "}
-                <span style={{ color: "var(--accent)", fontWeight: 750 }}>
-                  YOUR
-                </span>{" "}
-                logic — from the ground up.
-              </p>
-            </div>
+              </div>
+            ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* Lead */}
-        <section id="lead" className="section">
-          <div className="container" style={{ maxWidth: 760 }}>
-            <div className="card card-strong">
-              <h2 className="h2">Get your Version 1</h2>
-              <p className="lead">
-                Tell me a bit about your ops and I’ll respond with next steps.
-              </p>
-
-              <LeadForm />
-            </div>
+      {/* RELIABILITY CALLOUT */}
+      <section data-etch-element="section" className="section-sm">
+        <div data-etch-element="container" className="container card row-gap-s">
+          <div>
+            <p className="muted">I know what you’re thinking –</p>
+            <h2>“If it’s not a big brand, it won’t be reliable….”</h2>
           </div>
-        </section>
 
-        <footer className="footer">
-          <div className="container">
-            <div className="small">
-              Built for businesses that have outgrown “make it work.”
-            </div>
+          <div>
+            <p className="muted">Here’s the thing (and what they don’t want you to know) –</p>
+            <p className="h3">
+              A custom OS built specifically for your business is often more reliable,
+              more effective, more efficient— and costs less.
+            </p>
           </div>
-        </footer>
-      </main>
-    </>
+        </div>
+      </section>
+
+      {/* IMPROVES */}
+      <section data-etch-element="section" className="section row-gap-s">
+        <div data-etch-element="container" className="container">
+          <h2 className="h1">Here's what improves:</h2>
+        </div>
+
+        <div data-etch-element="container" className="container card pills-grid">
+          {[
+            "Automations",
+            "Workflows",
+            "Departments",
+            "Business Logic",
+            "Roles",
+            "Permissions",
+            "Integrations",
+            "Intelligence",
+          ].map((label) => (
+            <div key={label} className="pill">
+              <span aria-hidden="true" className="pill-dot" />
+              <span className="font-heavy">{label}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* WHAT'S YOUR LOGIK */}
+      <section data-etch-element="section" className="section">
+        <div data-etch-element="container" className="row-gap-s container">
+          <h2 className="h2">So — what’s your logik?</h2>
+          <p className="muted">
+            Most platforms force one answer. Custom software lets you define the rules.
+          </p>
+        </div>
+
+        <div
+          data-etch-element="container"
+          className="container stretch-column grid-2"
+        >
+          {[
+            ["Payroll", "Bi-weekly employees, weekly contractors?"],
+            ["Proposals", "Manual every time — or automated"],
+            ["Onboarding", "Same flow or personalized?"],
+            ["Workflow", "Change by department or deal size?"],
+            ["Inventory", "Centralized counts — or real-time by location?"],
+            ["Tracking", "High-level summaries — or action-level visibility?"],
+          ].map(([title, subtitle]) => (
+            <div key={title} className="card flex-column">
+              <div className="font-heavy">{title}</div>
+              <div className="muted">{subtitle}</div>
+            </div>
+          ))}
+        </div>
+
+        <div data-etch-element="container" className="container">
+          <div data-etch-element="container" className="width-fit banner">
+            <p className="h2 banner-text">
+              Imagine every piece of your system built for <br />
+              <span>YOUR</span> operations, <span>YOUR</span> workflow,{" "}
+              <span>YOUR LOGIK</span>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section id="lead" className="section">
+        <div data-etch-element="container" className="container center">
+          <div className="card card-strong">
+            <h2 className="h2 text-center">Get Your Version 1 for Free</h2>
+            <p className="lead center-text text-center">
+              We'll map out your needs, your business logic, and a plan for your system.
+              <br />
+              We'll build it out, and let you use it before deciding if it's right for you.
+            </p>
+          </div>
+          <LeadForm/>
+        </div>
+      </section>
+    </main>
   );
 }

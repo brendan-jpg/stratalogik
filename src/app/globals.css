@@ -1,38 +1,5 @@
-/* ===== Tokens (dark) ===== */
-:root {
-  --bg: #0b0f12;
-  --bg-2: #0f1520;
-
-  --surface: rgba(255, 255, 255, 0.04);
-  --surface-2: rgba(255, 255, 255, 0.06);
-
-  --border: rgba(255, 255, 255, 0.10);
-  --border-strong: rgba(255, 255, 255, 0.16);
-
-  --text: #ffffff;
-  --text-muted: rgba(255, 255, 255, 0.72);
-
-  --accent: #7ed957;
-  --accent-soft: rgba(126, 217, 87, 0.16);
-
-  --radius-s: 10px;
-  --radius-m: 16px;
-  --radius-l: 22px;
-
-  --pad-s: 10px;
-  --pad-m: 16px;
-  --pad-l: 26px;
-
-  --fs-s: 14px;
-  --fs: 16px;
-  --fs-l: 18px;
-  --fs-xl: 36px;
-  --fs-xxl: 52px;
-
-  color-scheme: dark;
-}
-
 @import "../styles/ui.css";
+@import "../styles/tokens.css";
 
 /* ===== Base ===== */
 *,
@@ -67,6 +34,87 @@ a {
 }
 
 img {
-  max-width: 100%;
+  max-width: 90%;
   display: block;
+}
+
+.banner-text,
+.h1,
+.h2,
+.h3,
+.lead {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: normal;
+}
+
+/* ===== Layout ===== */
+.container {
+  max-width: 1120px;
+  padding: var(--pad-l);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.section {
+  padding: 84px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.section-sm {
+  padding: 56px 0;
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 64px 0;
+  }
+  .section-sm {
+    padding: 44px 0;
+  }
+}
+
+/* ===== Background pattern layer ===== */
+.section{
+  position: relative;
+  isolation: isolate; /* clean stacking context */
+  overflow-x: clip;   /* prevents horizontal scrollbar (modern) */
+  /* fallback if you want broader support: overflow: hidden; */
+}
+
+.section::before{
+  content:"";
+  position:absolute;
+  inset:-1px;           /* keep your tiny bleed */
+  pointer-events:none;
+  opacity:0.25;
+
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.07) 1px, transparent 1px);
+  background-size:64px 64px;
+
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    #000 18%,
+    #000 85%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    #000 18%,
+    #000 85%,
+    transparent 100%
+  );
+
+  z-index:0;
+}
+
+.section > *{
+  position:relative;
+  z-index:1;
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Quicksand } from "next/font/google";
+import { Header } from "./components/site/Header";
 import "./globals.css";
 
 const quicksand = Quicksand({
@@ -28,12 +29,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: {
-  children: React.ReactNode;
-}) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${quicksand.variable} ${neoTech.variable}`}>
-      <body>{children}</body>
+    <html lang="en">
+      <body>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }
