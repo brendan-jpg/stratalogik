@@ -116,7 +116,7 @@ export default function Page() {
           <div>
             <p className="muted">Here's the thing (and what they don't want you to know) —</p>
             <p className="h3">
-              A custom OS built specifically for your business is often more reliable,
+              A custom OS built specifically for your business is often <br></br>more reliable,
               more effective, more efficient— and costs less.
             </p>
           </div>
@@ -124,7 +124,7 @@ export default function Page() {
       </section>
 
       {/* IMPROVES */}
-      <section data-etch-element="section" className="section row-gap-s">
+      <section data-etch-element="section" className="section">
         <div data-etch-element="container" className="container">
           <h2 className="h1">Here's what improves:</h2>
         </div>
@@ -189,16 +189,19 @@ export default function Page() {
 
       {/* CTA */}
       <section id="lead" className="section">
-        <div data-etch-element="container" className="container center">
-          <div className="card card-strong">
-            <h2 className="h2 text-center">Get Your Version 1 for Free</h2>
-            <p className="lead center-text text-center">
+        <div data-etch-element="container" className="container">
+          <div className="card row-gap-m card-strong">
+            <div>
+            <h2 className="h2">Get Your Version 1 for Free</h2>
+            <p className="lead">
               We'll map out your needs, your business logic, and a plan for your system.
               <br />
               We'll build it out, and let you use it before deciding if it's right for you.
             </p>
+            </div>
+            <LeadForm />
           </div>
-          <LeadForm />
+          
         </div>
       </section>
     </main>
