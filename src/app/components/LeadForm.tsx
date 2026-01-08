@@ -19,7 +19,7 @@ export function LeadForm() {
       <div className="card card-strong center">
         <h3 className="h2">Got it.</h3>
         <p className="muted">
-          Your message was sent successfully. I’ll be in touch shortly.
+          Your message was sent successfully. Iâ€™ll be in touch shortly.
         </p>
       </div>
     );
@@ -40,13 +40,13 @@ export function LeadForm() {
       </div>
 
       <div style={{ marginTop: 14 }}>
-        <div className="small">What’s the pain?</div>
+        <div className="small">Whatâ€™s the pain?</div>
         <textarea className="input" name="message" required />
       </div>
 
       <div style={{ marginTop: 16 }}>
         <button className="btn" type="submit" disabled={isPending}>
-          {isPending ? "Sending…" : "Send"}
+          {isPending ? "Sendingâ€¦" : "Send"}
         </button>
       </div>
     </form>

@@ -1,7 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
 import { LeadForm } from "./components/LeadForm";
-
-// app/page.tsx
 
 export default function Page() {
   return (
@@ -27,9 +26,9 @@ export default function Page() {
             for your business — and your business only.
           </p>
 
-          <div className="btn">
-            <a href="#lead">Try V1</a>
-          </div>
+          <Link href="#lead" className="btn">
+            Try V1
+          </Link>
         </div>
 
         <div data-etch-element="container" className="container grid-3">
@@ -70,13 +69,13 @@ export default function Page() {
           className="container center row-gap-s align-center"
         >
           <h2 className="h2 text-center">
-            You shouldn’t have to make your business adapt to a system – your
+            You shouldn't have to make your business adapt to a system — your
             system should adapt to your business.
           </h2>
           <p className="lead text-center">
             Big programs want to appeal to everyone, so they try to fit you into
-            their box. They profit — and you pay the price by trying to “make it
-            work.”
+            their box. They profit — and you pay the price by trying to "make it
+            work."
           </p>
         </div>
 
@@ -92,7 +91,7 @@ export default function Page() {
               "Cross team confusion",
               "Manual logging, creating, tracking",
               "Poor client experience",
-              "“Working around” your system",
+              "'Working around' your system",
               "Slow, clunky workflows",
             ].map((label) => (
               <div key={label} className="friction-cell">
@@ -110,12 +109,12 @@ export default function Page() {
       <section data-etch-element="section" className="section-sm">
         <div data-etch-element="container" className="container card row-gap-s">
           <div>
-            <p className="muted">I know what you’re thinking –</p>
-            <h2>“If it’s not a big brand, it won’t be reliable….”</h2>
+            <p className="muted">I know what you're thinking —</p>
+            <h2>"If it's not a big brand, it won't be reliable…."</h2>
           </div>
 
           <div>
-            <p className="muted">Here’s the thing (and what they don’t want you to know) –</p>
+            <p className="muted">Here's the thing (and what they don't want you to know) —</p>
             <p className="h3">
               A custom OS built specifically for your business is often more reliable,
               more effective, more efficient— and costs less.
@@ -152,7 +151,7 @@ export default function Page() {
       {/* WHAT'S YOUR LOGIK */}
       <section data-etch-element="section" className="section">
         <div data-etch-element="container" className="row-gap-s container">
-          <h2 className="h2">So — what’s your logik?</h2>
+          <h2 className="h2">So — what's your logik?</h2>
           <p className="muted">
             Most platforms force one answer. Custom software lets you define the rules.
           </p>
@@ -199,7 +198,7 @@ export default function Page() {
               We'll build it out, and let you use it before deciding if it's right for you.
             </p>
           </div>
-          <LeadForm/>
+          <LeadForm />
         </div>
       </section>
     </main>
