@@ -50,7 +50,7 @@ export function LeadForm() {
       </div>
 
       <div style={{ marginTop: 14 }}>
-        <div className="small">What's your pain?</div>
+        <div className="small">Specific issues you'd like to solve</div>
         <textarea className="input" name="message" required />
       </div>
 

@@ -1,40 +1,41 @@
-import Image from "next/image";
-import Link from "next/link";
 import { LeadForm } from "./components/LeadForm";
 
 export default function Page() {
   return (
     <main>
-      {/* HERO */}
       <section data-etch-element="section" className="section">
-        <div data-etch-element="container" className="container row-gap-s">
-          <div className="pill">
-            <span aria-hidden="true" className="pill-dot" />
-            <span className="small">
-              Custom internal operating systems for real operations
-            </span>
+        <div data-etch-element="container" className="container row-gap-m">
+          <div className="row-gap-s">
+            <div className="pill">
+              <span aria-hidden="true" className="pill-dot"></span>
+              <span className="small">
+                Custom internal operating systems for real operations
+              </span>
+            </div>
+
+            <h1 className="h1">
+              Fully custom internal OS for your org. <br />
+              Your Business. Your Logik.
+            </h1>
           </div>
 
-          <h1 className="h1">
-            Fully custom internal OS for your org. <br />
-            Your Business. Your Logik.
-          </h1>
+          <div className="row-gap-s">
+            <p className="lead">
+              No duct tape. No forcing five different tools to work together.
+              When operations outgrow cookie-cutter platforms, you need a system
+              built for your business — and your business only.
+            </p>
 
-          <p className="lead">
-            No duct tape. No forcing five different tools to work together. When
-            operations outgrow cookie-cutter platforms, you need a system built
-            for your business — and your business only.
-          </p>
-
-          <Link href="#lead" className="btn">
-            Try V1
-          </Link>
+            <div className="btn">
+              <a href="#lead">Try V1</a>
+            </div>
+          </div>
         </div>
 
         <div data-etch-element="container" className="container grid-3">
           <div className="card flex-column">
             <div className="pill">
-              <span aria-hidden="true" className="pill-dot" />
+              <span aria-hidden="true" className="pill-dot"></span>
               <span className="font-heavy small">End-to-End</span>
             </div>
             <div className="muted">From requirements → build → launch → iteration.</div>
@@ -42,7 +43,7 @@ export default function Page() {
 
           <div className="card flex-column">
             <div className="pill">
-              <span aria-hidden="true" className="pill-dot" />
+              <span aria-hidden="true" className="pill-dot"></span>
               <span className="font-heavy small">One-to-One</span>
             </div>
             <div className="muted">
@@ -52,7 +53,7 @@ export default function Page() {
 
           <div className="card flex-column">
             <div className="pill">
-              <span aria-hidden="true" className="pill-dot" />
+              <span aria-hidden="true" className="pill-dot"></span>
               <span className="font-heavy small">Your Logik</span>
             </div>
             <div className="muted">
@@ -62,129 +63,154 @@ export default function Page() {
         </div>
       </section>
 
-      {/* ADAPTATION SECTION */}
       <section data-etch-element="section" className="section">
-        <div
-          data-etch-element="container"
-          className="container center row-gap-s align-center"
-        >
+        <div data-etch-element="container" className="container center row-gap-xs">
           <h2 className="h2 text-center">
-            You shouldn't have to make your business adapt to a system — your
-            system should adapt to your business.
+            Your system should adapt to your business. <br />
+            Most businesses have to adapt to their system.
           </h2>
-          <p className="lead text-center">
-            Big programs want to appeal to everyone, so they try to fit you into
-            their box. They profit — and you pay the price by trying to "make it
-            work."
-          </p>
         </div>
 
-        <div
-          data-etch-element="container"
-          className="container align-center row-gap-s"
-        >
-          <h3 className="h3 text-center">What no longer gets in the way when you go custom:</h3>
+        <div data-etch-element="container" className="container align-center row-gap-s">
+          <h3 className="h3">What no longer gets in the way when you go custom:</h3>
 
           <div className="friction-grid">
+            <div className="friction-cell">
+              <div className="pill">
+                <span aria-hidden="true" className="red-pill-dot"></span>
+                <span className="font-heavy small">Admin work</span>
+              </div>
+            </div>
+
+            <div className="friction-cell">
+              <div className="pill">
+                <span aria-hidden="true" className="red-pill-dot"></span>
+                <span className="font-heavy small">Cross team confusion</span>
+              </div>
+            </div>
+
+            <div className="friction-cell">
+              <div className="pill">
+                <span aria-hidden="true" className="red-pill-dot"></span>
+                <span className="font-heavy small">
+                  Manual logging, creating, tracking
+                </span>
+              </div>
+            </div>
+
+            <div className="friction-cell">
+              <div className="pill">
+                <span aria-hidden="true" className="red-pill-dot"></span>
+                <span className="font-heavy small">Poor client experience</span>
+              </div>
+            </div>
+
+            <div className="friction-cell">
+              <div className="pill">
+                <span aria-hidden="true" className="red-pill-dot"></span>
+                <span className="font-heavy small">“Working around” your system</span>
+              </div>
+            </div>
+
+            <div className="friction-cell">
+              <div className="pill">
+                <span aria-hidden="true" className="red-pill-dot"></span>
+                <span className="font-heavy small">Slow, clunky workflows</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-etch-element="section" className="section">
+        <div data-etch-element="container" className="container">
+          <div className="card row-gap-m">
+            <div className="row-gap-xs">
+              <p className="muted">I know what you’re thinking –</p>
+              <h2 className="h2">
+                “If it’s not a <span className="accent">big brand,</span> it won’t
+                be reliable….”
+              </h2>
+            </div>
+
+            <div className="row-gap-xs">
+              <p className="muted">Here’s what they don’t want you to know –</p>
+              <h2 className="h3">
+                A custom OS built specifically for your business is often
+                <br /> more reliable, more effective, and costs less.
+              </h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-etch-element="section" className="section">
+        <div data-etch-element="container" className="container row-gap-xs">
+          <div className="row-gap-xs">
+            <h2 className="h2">What this improves</h2>
+          </div>
+
+          <div data-etch-element="container" className="card pills-grid">
             {[
-              "Admin work",
-              "Cross team confusion",
-              "Manual logging, creating, tracking",
-              "Poor client experience",
-              "'Working around' your system",
-              "Slow, clunky workflows",
+              "Automations",
+              "Workflows",
+              "Departments",
+              "Business Logic",
+              "Roles",
+              "Permissions",
+              "Integrations",
+              "Intelligence",
             ].map((label) => (
-              <div key={label} className="friction-cell">
-                <div className="pill">
-                  <span aria-hidden="true" className="red-pill-dot" />
-                  <span className="font-heavy small">{label}</span>
-                </div>
+              <div key={label} className="pill">
+                <span aria-hidden="true" className="pill-dot"></span>
+                <span className="font-heavy">{label}</span>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-{/* RELIABILITY CALLOUT */}
-<section data-etch-element="section" className="section">
-  <div data-etch-element="container" className="container">
-    <div className="card row-gap-s">
-      <div>
-        <p className="muted">I know what you're thinking —</p>
-        <h2 className="h2">"If it's not a big brand, it won't be reliable…."</h2>
-      </div>
-
-      <div>
-        <p className="muted">Here's the thing (and what they don't want you to know) —</p>
-        <p className="h3">
-          A custom OS built specifically for your business is often <br />
-          more reliable, more effective, more efficient — and costs less.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-{/* IMPROVES */}
-<section data-etch-element="section" className="section">
-  <div data-etch-element="container" className="container row-gap-m">
-    {/* Heading */}
-    <div className="row-gap-xs">
-      <h2 className="h2">What gets better</h2>
-      <p className="muted">
-        These aren’t features. They’re the systems that quietly make everything work.
-      </p>
-    </div>
-
-    {/* Pills */}
-    <div className="card pills-grid">
-      {[
-        "Automations",
-        "Workflows",
-        "Departments",
-        "Business Logic",
-        "Roles",
-        "Permissions",
-        "Integrations",
-        "Intelligence",
-      ].map((label) => (
-        <div key={label} className="pill">
-          <span aria-hidden="true" className="pill-dot" />
-          <span className="font-heavy">{label}</span>
-        </div>
-      ))}
-    </div>
-  </div>
-</section>
-
-
-      {/* WHAT'S YOUR LOGIK */}
       <section data-etch-element="section" className="section">
         <div data-etch-element="container" className="row-gap-xs container">
-          <h2 className="h2">So — what's your logik?</h2>
+          <h2 className="h2">
+            So — what’s your <span className="accent">LOGIK</span>?
+          </h2>
           <p className="muted">
-            Most platforms force one answer. Custom software lets you define the rules.
+            Most platforms force one answer. Custom software lets you define the
+            rules.
           </p>
         </div>
 
-        <div
-          data-etch-element="container"
-          className="container stretch-column grid-2"
-        >
-          {[
-            ["Payroll", "Bi-weekly employees, weekly contractors?"],
-            ["Proposals", "Manual every time — or automated"],
-            ["Onboarding", "Same flow or personalized?"],
-            ["Workflow", "Change by department or deal size?"],
-            ["Inventory", "Centralized counts — or real-time by location?"],
-            ["Tracking", "High-level summaries — or action-level visibility?"],
-          ].map(([title, subtitle]) => (
-            <div key={title} className="card flex-column">
-              <div className="font-heavy">{title}</div>
-              <div className="muted">{subtitle}</div>
-            </div>
-          ))}
+        <div data-etch-element="container" className="container stretch-column grid-2">
+          <div className="card">
+            <div className="h3 accent">Payroll</div>
+            <div className="muted">Bi-weekly employees, weekly contractors?</div>
+          </div>
+
+          <div className="card">
+            <div className="h3 accent">Proposals</div>
+            <div className="muted">Manual every time — or automated</div>
+          </div>
+
+          <div className="card">
+            <div className="h3 accent">Onboarding</div>
+            <div className="muted">Same flow or personalized?</div>
+          </div>
+
+          <div className="card">
+            <div className="h3 accent">Workflow</div>
+            <div className="muted">Change by department or deal size?</div>
+          </div>
+
+          <div className="card">
+            <div className="h3 accent">Inventory</div>
+            <div className="muted">Centralized counts — or real-time by location?</div>
+          </div>
+
+          <div className="card">
+            <div className="h3 accent">Tracking</div>
+            <div className="muted">High-level summaries — or action-level visibility?</div>
+          </div>
         </div>
 
         <div data-etch-element="container" className="container">
@@ -198,21 +224,27 @@ export default function Page() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section id="lead" className="section">
+      <section data-etch-element="section" id="lead" className="section">
         <div data-etch-element="container" className="container">
-          <div className="card row-gap-m card-strong">
+          <div className="card card-strong row-gap-m">
             <div>
-            <h2 className="h2">Get Your Version 1 for Free</h2>
-            <p className="lead">
-              We'll map out your needs, your business logic, and a plan for your system.
+             <h2 className="h2">Get Your Version 1 for Free</h2>
+             <p className="lead">
+              We'll map out your needs, your business logic, and a plan for your
+              system.
               <br />
-              We'll build it out, and let you use it before deciding if it's right for you.
+              We'll build it out, and let you use it before deciding if it's
+              right for you.
             </p>
-            </div>
-            <LeadForm />
           </div>
+        
           
+          <div className="form-wrap">
+          <LeadForm />
+          </div>
+</div>
+          </div>
+          <div>
         </div>
       </section>
     </main>

@@ -50,6 +50,10 @@
   letter-spacing: -0.01em;
 }
 
+.accent {
+  color: var(--accent);
+}
+
 .lead {
   font-size: var(--fs-l);
   color: var(--text-muted);
@@ -285,12 +289,6 @@ textarea.input {
   color: rgba(255, 255, 255, 0.68);
 }
 
-/* ===== Footer ===== */
-.footer {
-  padding: 36px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  color: rgba(255, 255, 255, 0.64);
-}
 
 /* ===== Banner ===== */
 .banner {
@@ -381,4 +379,10 @@ textarea.input {
 
 .font-heavy {
   font-weight: 750;
+}
+
+.form-wrap {
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-m);
+  padding: var(--pad-m);
 }
