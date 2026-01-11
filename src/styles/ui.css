@@ -229,7 +229,19 @@ textarea.input {
 .grid-3 {
   display: grid;
   gap: 16px;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
 }
 
 .grid-2 {
@@ -385,4 +397,47 @@ textarea.input {
   border: 1px solid var(--accent);
   border-radius: var(--radius-m);
   padding: var(--pad-m);
+}
+
+/* 4-column grid helper */
+.grid-4{
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px){
+  .grid-4{ grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 520px){
+  .grid-4{ grid-template-columns: 1fr; }
+}
+
+/* Clean list (matches your muted text tokens) */
+.clean-list{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.clean-list li{
+  position: relative;
+  padding-left: 18px;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.clean-list li::before{
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  background: currentColor;
+  opacity: 0.6;
 }

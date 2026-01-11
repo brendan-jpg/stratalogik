@@ -72,7 +72,7 @@ export default function Page() {
         </div>
 
         <div data-etch-element="container" className="container align-center row-gap-s">
-          <h3 className="h3">What no longer gets in the way when you go custom:</h3>
+          <h3 className="h2">Here's what gets in the way:</h3>
 
           <div className="friction-grid">
             <div className="friction-cell">
@@ -144,6 +144,132 @@ export default function Page() {
         </div>
       </section>
 
+<section id="fit" className="section">
+  <div className="container row-gap-l">
+    <div className="center-stack text-center row-gap-s">
+      <h2 className="h2">Who this is for</h2>
+      <p className="lead center-text">
+        Teams that sell expertise, manage deliverables, and need<br></br> one system for
+        sales, execution, and visibility.
+      </p>
+    </div>
+
+    <div className="grid-3 card">
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Agencies</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Consulting firms</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Engineering firms</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Professional services</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Architecture &amp; design firms</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>IT &amp; technical teams</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Multi-department organizations</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Productized service businesses</span>
+      </div>
+      <div className="pill">
+        <span className="pill-dot" aria-hidden="true" />
+        <span>Client-heavy businesses</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities" className="section section-sm">
+  <div className="container row-gap-l">
+    <div className="center-stack text-center row-gap-s">
+      <h2 className="h2">What we can do</h2>
+      <p className="lead center-text">
+        CRM, delivery, people, and financials — connected end-to-end so{" "}
+        <br />
+        nothing falls between “sold” and “done.”
+      </p>
+    </div>
+
+    <div className="grid-4">
+      <div className="card">
+        <h3 className="h3 accent">Sales &amp; CRM</h3>
+        <ul className="clean-list">
+          <li>CRM (companies, contacts, history)</li>
+          <li>Lead management &amp; qualification</li>
+          <li>Deal pipelines &amp; forecasting</li>
+          <li>Proposal builder</li>
+          <li>E-signatures</li>
+          <li>Sales activity tracking</li>
+        </ul>
+      </div>
+
+      <div className="card">
+        <h3 className="h3 accent">Project &amp; Delivery</h3>
+        <ul className="clean-list">
+          <li>Project management &amp; templates</li>
+          <li>Task management &amp; recurring work</li>
+          <li>Milestones, phases, dependencies</li>
+          <li>Approvals &amp; handoffs</li>
+          <li>File management tied to work</li>
+          <li>Client portal</li>
+        </ul>
+      </div>
+
+      <div className="card">
+        <h3 className="h3 accent">Team &amp; Communication</h3>
+        <ul className="clean-list">
+          <li>Employee &amp; contractor management</li>
+          <li>Roles &amp; permissions</li>
+          <li>Internal comments &amp; mentions</li>
+          <li>External communications tracking</li>
+          <li>Automated emailing</li>
+          <li>Notifications &amp; activity feed</li>
+        </ul>
+      </div>
+
+      <div className="card">
+        <h3 className="h3 accent">Time, Money &amp; Ops</h3>
+        <ul className="clean-list">
+          <li>Time tracking (billable / non-billable)</li>
+          <li>Revenue tracking</li>
+          <li>P&amp;L &amp; profitability</li>
+          <li>Budget vs actual</li>
+          <li>Utilization reporting</li>
+          <li>Exports &amp; reporting</li>
+        </ul>
+      </div>
+    </div>
+
+    <div className="banner">
+      <p className="banner-text">
+        Integrates with your stack via{" "}
+        <strong className="accent">3rd-party APIs, webhooks, and automations</strong>.
+      </p>
+      <p className="muted" style={{ marginTop: 10 }}>
+        Email, calendar, accounting, analytics, forms, and internal systems.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
       <section data-etch-element="section" className="section">
         <div data-etch-element="container" className="container row-gap-xs">
           <div className="row-gap-xs">
@@ -170,8 +296,8 @@ export default function Page() {
         </div>
       </section>
 
-      <section data-etch-element="section" className="section">
-        <div data-etch-element="container" className="row-gap-xs container">
+      <section data-etch-element="section" className="section row-gap-xs">
+        <div data-etch-element="container" className="container-s">
           <h2 className="h2">
             So — what’s your <span className="accent">LOGIK</span>?
           </h2>

@@ -57,6 +57,18 @@ img {
   width: 100%;
 }
 
+.container-s {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+
+  padding-top: var(--pad-s);
+  padding-bottom: var(--pad-s);
+
+  padding-left: var(--pad-l);
+  padding-right: var(--pad-l);
+}
+
 .section {
   padding: 84px 0;
   display: flex;
